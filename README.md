@@ -72,11 +72,11 @@ Driving innovation through AI engineering, system design, and architecture to so
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=akashshelke07&show_icons=true&theme=github_dark&hide_border=true&count_private=true&bg_color=00000000" />
+  <img height="170" src="https://gh-stats-psi.vercel.app/api?username=akashshelke07&show_icons=true&theme=default&hide_border=true&count_private=true" />
   &nbsp;
-  <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=akashshelke07&theme=github-dark-blue&hide_border=true&background=00000000" />
+  <img height="170" src="https://streak-stats.demolab.com?user=akashshelke07&theme=default&hide_border=true" />
 </p>
 
 <p align="center">
-  <img width="92%" src="https://github-readme-activity-graph.vercel.app/graph?username=akashshelke07&theme=github-compact&hide_border=true&bg_color=00000000" />
+  <img width="92%" src="https://github-readme-activity-graph-eight.vercel.app/graph?username=akashshelke07&theme=minimal&hide_border=true" />
 </p>
