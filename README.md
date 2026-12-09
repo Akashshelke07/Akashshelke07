@@ -1,4 +1,4 @@
-# Akash Shelke
+# Akash Shelke Patil
 
 **AI Engineer · Full-Stack Developer · Finance Enthusiast**
 
